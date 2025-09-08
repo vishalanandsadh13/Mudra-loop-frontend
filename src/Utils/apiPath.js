@@ -1,4 +1,4 @@
-export const BASE_URL = "https://mudra-loop-backend.onrender.com";
+export const BASE_URL = "https://mudra-loop.onrender.com";
 
 const API_PATHS = {
   Auth: {
